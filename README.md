@@ -1,13 +1,12 @@
 # ZSL — Zyraxon Sovereign License
 
-The official, canonical home for the Zyraxon license family.
+The official, canonical home of the Zyraxon Sovereign License.
 
-Two licenses live here:
+One license lives here:
 
 | File | License | What it is |
 |------|---------|------------|
-| [`ZSL-X-LICENSE.txt`](./ZSL-X-LICENSE.txt) | **ZYRAXON Sovereign License — X Edition** | The current license of ZYRAXON AI. |
-| [`MEKRA-X-LICENSE.txt`](./MEKRA-X-LICENSE.txt) | **MEKRA-X License** | The successor edition, and the strictest of the family. |
+| [`ZSL-X-LICENSE`](./ZSL-X-LICENSE) | **ZYRAXON Sovereign License — X Edition, v2.0.1** | The license of every ZYRAXON product. |
 
 Copyright © onelpawarai. All rights reserved.
 Trademarks ZYRAXON, MEKRA, and MYRA are marks of onelpawarai.
@@ -114,7 +113,7 @@ surface.
 
 Pull requests, issues, and improvements are welcome. Contributors
 keep ownership of what they contribute, and grant a patent license
-for it under Section 8 of each license.
+for it under Section 8 of the license.
 
 You do not need to sign a CLA to be credited as a contributor, and
 you do not need permission to use the software in order to
@@ -122,23 +121,29 @@ contribute to it.
 
 ---
 
-## Version transition
+## Perpetuity — there is no transition
 
-These licenses do **not** transfer on their own to a future edition.
-A future edition becomes applicable only as stated in the
-transition notice published by the Licensor in this repository, and
-no change of terms applies retroactively to copies already obtained.
+This license is permanent. Section 13 says so in the license itself:
 
-The scheduled transition is documented in
-[`.github/workflows/license-transition.yml`](./.github/workflows/license-transition.yml),
-which opens a tracked change on the transition date rather than
-silently altering anyone's terms.
+> 13.1 This license is permanent. It has no expiry date, and it is
+>      not replaced by any later edition for a copy already obtained.
+>
+> 13.2 No future edition, amendment, or successor license applies
+>      retroactively to any copy distributed under this version.
+>
+> 13.3 A Licensee's rights under this version continue for as long as
+>      the Licensee complies with it.
+
+There is no transition date, no successor edition, and no automatic
+change of terms. An earlier draft of this repository described a
+scheduled transition to a second edition on 1 January 2028; that draft
+is withdrawn, and no copy of it governs anything.
 
 ---
 
 ## Notice on third-party components
 
-These licenses are original grants of rights and do not incorporate
+This license is an original grant of rights and do not incorporate
 or reference any third-party open-source license unless explicitly
 stated in an accompanying `NOTICE` file. Any third-party component
 remains under its own license.
@@ -149,4 +154,4 @@ remains under its own license.
 
 Open an issue in this repository, or in the main ZYRAXON AI
 repository. Issues about terms, wording, or how a planned use case
-maps onto these licenses are welcome and will be answered plainly.
+maps onto this license is welcome and will be answered plainly.

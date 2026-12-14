@@ -1,5 +1,5 @@
 ZYRAXON SOVEREIGN LICENSE — X EDITION (ZSL-X)
-Version 2.0.0
+Version 2.0.1
 
 Copyright (c) 2026 onelpawarai ("Licensor"). All Rights Reserved.
 Trademark: ZYRAXON, MEKRA, MYRA. Registered marks of onelpawarai.
@@ -292,14 +292,17 @@ TERMINATION
      the obligations that by their nature should survive.
 
 =======================================================================
-VERSION TRANSITION
+PERPETUITY
 =======================================================================
 
-13.1 This license does not transfer on its own to a future
-     license. A future license edition becomes applicable only as
-     stated in the transition notice published by the Licensor in
-     this repository. No retroactive change of terms applies to
-     copies already obtained.
+13.1 This license is permanent. It has no expiry date, and it is
+     not replaced by any later edition for a copy already obtained.
+
+13.2 No future edition, amendment, or successor license applies
+     retroactively to any copy distributed under this version.
+
+13.3 A Licensee's rights under this version continue for as long as
+     the Licensee complies with it.
 
 =======================================================================
 ENTIRE AGREEMENT
@@ -316,5 +319,5 @@ ENTIRE AGREEMENT
      instrument signed by the Licensor.
 
 =======================================================================
-END OF ZSL-X LICENSE v2.0.0
+END OF ZSL-X LICENSE v2.0.1
 =======================================================================
