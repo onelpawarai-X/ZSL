@@ -8,7 +8,7 @@ One license lives here:
 |------|---------|------------|
 | [`ZSL-X-LICENSE`](./ZSL-X-LICENSE) | **ZYRAXON Sovereign License — X Edition, v2.0.1** | The license of every ZYRAXON product. |
 
-Copyright © onelpawarai. All rights reserved.
+Copyright © 2026 ZYRAXON AI Ltd., Bangladesh. All rights reserved.
 Trademarks ZYRAXON, MEKRA, and MYRA are marks of onelpawarai.
 
 ---
@@ -155,3 +155,11 @@ remains under its own license.
 Open an issue in this repository, or in the main ZYRAXON AI
 repository. Issues about terms, wording, or how a planned use case
 maps onto this license is welcome and will be answered plainly.
+
+---
+
+<p align="center">
+  <sub><b>ZYRAXON AI Ltd.</b>, Bangladesh · © 2026 ZYRAXON AI Ltd. All rights reserved.</sub><br/>
+  <sub>ZYRAXON AI Ltd. · ZYRAXON Lab Limited · ZYRAXON Technologies Ltd.</sub><br/>
+  <sub>ZYRAXON, MEKRA and MYRA are marks of onelpawarai. Third-party names belong to their owners.</sub>
+</p>
